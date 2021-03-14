@@ -3,9 +3,9 @@
 ### Linting and code style enforcement:
 The linting extension, Prettier Code-Formatter, allows us to create a standardized coding style through our project in visual studio code. It works for most languages, but we will primarily use it for HTML, CSS, and javascript. Using linter will help identify violations of common rules, such as combining two different data types together, indexing over arrays size, dereferencing a null pointer, etc. Some small examples of prettier-code formatter is that it auto changes single quote to double quote, adds semicolon at the end of statements, and it adjusts all the codes we pull from gitHub. With this extension, everyone will have the same coding format and easier to read for viewers when they visit. In order to lint, press:
 
-ctrl + SHIFT + P (or command + SHIFT + P on mac)
-Then click:
-Format Document  
+ctrl + SHIFT + P (or command + SHIFT + P on mac)  
+Then click:  
+Format Document    
 
 ### Code Quality Tool: Code Factor:
 This tool will be used to measure and improve the quality of the code of our project. This is a free product that works with GitHub to provide feedback on code quality with letter grades and issues regarding files, pull requests, branches, etc. You can view your repo on their website codefactor.io which allows you to view general issues, pull requests, files, and active branches. The free version of Codefactor allows one private repository and unlimited public repositories.
