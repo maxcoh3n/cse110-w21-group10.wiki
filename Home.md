@@ -96,8 +96,8 @@ Here are a few interests that we share:
 
 ### Movies
 
-![CatchMe](images/catchMe.jpg)
+![CatchMe](https://github.com/maxcoh3n/cse110-w21-group10/blob/develop/images/images/catchMe.jpg)
 
 ### Video Games
 
-![League](images/league.jpg)
+![League](https://github.com/maxcoh3n/cse110-w21-group10/blob/develop/images/images/league.jpg)
