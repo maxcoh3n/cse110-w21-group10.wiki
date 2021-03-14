@@ -1,5 +1,3 @@
-# Getting Started
-
 ## Setup guide
 
 1. Cloning the repo
