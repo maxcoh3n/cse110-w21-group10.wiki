@@ -92,7 +92,7 @@ Here are a few interests that we share:
 
 ### Sports
 
-![Dodgers](images/dodgers.jpg)
+![Dodgers](https://github.com/maxcoh3n/cse110-w21-group10/images/dodgers.jpg)
 
 ### Movies
 
