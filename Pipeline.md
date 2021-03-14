@@ -1,4 +1,3 @@
-## Pipeline
 
 ### Linting and code style enforcement:
 The linting extension, Prettier Code-Formatter, allows us to create a standardized coding style through our project in visual studio code. It works for most languages, but we will primarily use it for HTML, CSS, and javascript. Using linter will help identify violations of common rules, such as combining two different data types together, indexing over arrays size, dereferencing a null pointer, etc. Some small examples of prettier-code formatter is that it auto changes single quote to double quote, adds semicolon at the end of statements, and it adjusts all the codes we pull from gitHub. With this extension, everyone will have the same coding format and easier to read for viewers when they visit. In order to lint, press:
@@ -20,3 +19,6 @@ This portion of the CI/CD Pipeline workflow is taking care of the documentation 
 It is very important to test recently pushed code to github during the CI/CD Pipeline. In our project we have set up Jest to help us run javascript unit testing. We have integrated it into github actions so that it will be an autonomous feature in the pipeline. The way it works is that when a group member pushes a new change to the repository, Github actions will run the command ‘npm test’ which will run jest on a specific file in our repository. In the specific file that we want jest to run on, we can add and modify unit tests as the project progresses. These unit tests are the first safety net in our pipeline. When they are finished, we have automatically verified that the new code a group member has added still passes all the tests that we expect it to. And of course if not all the tests are passed, the group member has very quick and informative feedback that will need to be fixed before someone reviews the changes.
 
 If we were to continue to work on this project, we would also like to add End To End tests with Cypress. Unfortunately, we were not able to get to this stage. 
+
+
+![Pipeline diagram](https://github.com/maxcoh3n/cse110-w21-group10/blob/develop/specs/pipeline/pipeline1.PNG)## Pipeline
