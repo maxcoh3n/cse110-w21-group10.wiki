@@ -21,4 +21,4 @@ It is very important to test recently pushed code to github during the CI/CD Pip
 If we were to continue to work on this project, we would also like to add End To End tests with Cypress. Unfortunately, we were not able to get to this stage. 
 
 
-![Pipeline diagram](https://github.com/maxcoh3n/cse110-w21-group10/blob/develop/specs/pipeline/pipeline1.PNG)## Pipeline
+![Pipeline diagram](https://github.com/maxcoh3n/cse110-w21-group10/blob/develop/specs/pipeline/pipeline1.PNG)
