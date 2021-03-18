@@ -1,6 +1,6 @@
 # CSE 110 Group 10 - Keyboard Warriors
 Welcome to the Keyboard Warriors' homepage. Here you can find our team values, rules, and a brief introduction to each team member.
-
+![The Keyboard Warrior](https://github.com/maxcoh3n/cse110-w21-group10/blob/develop/images/keyboardWarrior.png)
 #### Navigation Links
 * [Values](#team-values)
 * [Rules](#team-rules)
